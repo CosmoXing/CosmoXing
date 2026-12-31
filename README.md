@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header&fontSize=42&animation=fadeIn&fontAlignY=38" alt="header"/>
 
-**Java 后端 · Python 自动化 · 前端全栈 · C/C++ 底层**
+**Java 后端 · Python 自动化 · 前端全栈**
 
 <p>
   <img src="https://img.shields.io/badge/Email-jison747@gamil.com-blue?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
